@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-play-dead.gif` (+ still): fun-mode group D of mod v0.13.0 (play dead), third-person view of the rig test client, no HUD; every frame checked (no menu, console, debug text, cursor or player name).
 - `gifs/fun-modes-admin-fun.gif` (+ still): admin fun commands `!pop` and `!launch` (mod v0.13.0), bots only, every frame checked.
 
 - `gifs/fun-modes-grenade-kick.gif`, `fun-modes-party-panzer.gif`, `fun-modes-guided-rocket.gif`, `fun-modes-dynamite-chain.gif` (+ stills): fun-mode group B of mod v0.13.0 (explosives & projectiles), recorded on rig D, no HUD; every frame checked (no menu, console, debug or player name).
