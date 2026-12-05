@@ -8,8 +8,10 @@ topic is the file-name prefix (`config-builder-`, `website-`,
 languages has no suffix. Only demo data (no real IPs, names or
 passwords; placeholders like `changeme`).
 
-The manual's PDF cannot animate: it uses a still frame of each GIF,
-kept only in the docs repository.
+The manual's PDF cannot animate: it uses a still frame of each GIF.
+The still lies next to its GIF here as `<name>-still.png` (also used as
+the website poster image); the docs repository keeps a copy in its
+`images/` folder.
 
 How the config-builder GIFs are made (reproducible): the release binary
 runs on its own Xvfb display (1280x1000), window 1100x820 (admin page:

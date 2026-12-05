@@ -24,8 +24,9 @@ so the book stays buildable from one repo.
   (e.g. `hitboxes-prone-side.png`, `config-builder-identity-de.png`).
   `-de` marks a German-UI variant; images without text have no suffix.
 - GIFs: `gifs/<topic>-<detail>[-de].gif`, 3–8 s, max 800 px wide,
-  < 1.5 MB, ≤128 colours, demo data only; the docs repo keeps a still
-  frame of each for the PDF.
+  < 1.5 MB, ≤128 colours, demo data only; each GIF has a still frame
+  `<name>-still.png` next to it (used by the manual's PDF and as the
+  poster image on the website).
 - PNG, 1280x720 for in-game shots unless a crop is clearer.
 - Every image has a line in the folder's `INDEX.md`: file, what it shows,
   mod version, map, relevant cvars, date — so a shot can be reproduced

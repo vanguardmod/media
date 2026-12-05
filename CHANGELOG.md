@@ -11,6 +11,10 @@ to the date.
 
 ## [Unreleased]
 
+### Added
+
+- `gifs/*-still.png`: the still frame of every GIF (16 files, copied from the docs repo's `images/`), so all media are in one place; README and `gifs/INDEX.md` describe the convention.
+
 ### Changed
 
 - `gifs/fun-modes-drag-bodies.gif` re-recorded (closer camera; the first cut ended on main-menu frames) and `gifs/fun-modes-shove.gif` re-cut (the first cut showed an admin centre-print); every frame of all fun-mode GIFs re-checked.
