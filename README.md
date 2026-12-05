@@ -29,8 +29,17 @@ so the book stays buildable from one repo.
 - No player names other than test bots / `VGTester`, no IP addresses,
   no GUIDs in any image.
 
-## Licence
+## Copyright
 
-TODO (owner): choose a licence for VanguardMod's own media. Game content
-visible in screenshots (maps, models, textures) belongs to its respective
-owners (id Software / Splash Damage, ET: Legacy contributors).
+Copyright © VanguardMod. All rights reserved.
+
+The screenshots and media in this repository belong to the VanguardMod
+project. They are **not** covered by the GPL of the mod or the manual.
+VanguardMod's own manual ([vanguardmod/docs](https://github.com/vanguardmod/docs))
+and website use them with the project's permission. Anyone else (press,
+reviews, community sites) needs permission first; ask via the issue tracker
+on [vanguardmod.com](https://vanguardmod.com).
+
+Game content visible in the screenshots (maps, models, textures, fonts)
+remains the property of its respective owners (id Software / Splash Damage,
+ET: Legacy contributors); this notice claims no rights to it.
