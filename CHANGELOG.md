@@ -17,6 +17,8 @@ to the date.
 
 ### Added
 
+- `website/website-coming-soon.png` and `website-coming-soon-de.png`
+  (coming-soon landing page in the current brand design, EN/DE, desktop).
 - `fun-modes/fun-modes-shove.png` and `fun-modes/fun-modes-goomba.png`
   (shove and goomba stomp from the fun-mode feature pack, mod v0.10.0).
 - `CONTRIBUTING.md` / `CONTRIBUTING.de.md` (how to add or replace a
