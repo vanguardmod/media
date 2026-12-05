@@ -13,6 +13,8 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-admin-fun.gif` (+ still): admin fun commands `!pop` and `!launch` (mod v0.13.0), bots only, every frame checked.
+
 - `gifs/fun-modes-grenade-kick.gif`, `fun-modes-party-panzer.gif`, `fun-modes-guided-rocket.gif`, `fun-modes-dynamite-chain.gif` (+ stills): fun-mode group B of mod v0.13.0 (explosives & projectiles), recorded on rig D, no HUD; every frame checked (no menu, console, debug or player name).
 - `gifs/fun-modes-{headshot-instagib,infinite-sprint,regeneration,knockback,fall-damage,fast-reload,map-gravity}.gif` (+ stills): the fun-mode pack features that had no media yet, recorded with the v0.11.1 release on rig B (Omni-bots, demo replay, freecam); every frame checked (no menu, console, debug, REPLAY/RECORD marker or non-bot name).
 - `console/console-fun-join-map-gravity.png`: the join line naming a map-set value (`(map: gravity 150; ...)`).
