@@ -17,6 +17,7 @@ to the date.
 
 ### Added
 
+- In-game fun-mode GIFs from test rig B (`gifs/fun-modes-{low-gravity,double-jump,throwing-knives,drag-bodies,goomba-stomp,shove}.gif`), only bots and the test name VGTester, rows in `gifs/INDEX.md`.
 - EN/DE screenshot pairs from the rig: `menus/menus-admin-{en,de}.png`
   (in-game admin menu, vanguard#54), `menus/menus-credits-{en,de}.png`
   and `console/console-fun-join-{en,de}.png` (mod strings in English and
