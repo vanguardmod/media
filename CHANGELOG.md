@@ -11,6 +11,10 @@ to the date.
 
 ## [Unreleased]
 
+### Changed
+
+- CONTRIBUTING (EN+DE): rules for community screenshots/GIFs — own work only, privacy, usage rights for VanguardMod, credit in INDEX.md.
+
 ### Added
 
 - `CONTRIBUTING.md` / `CONTRIBUTING.de.md` (how to add or replace a

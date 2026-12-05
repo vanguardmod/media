@@ -10,9 +10,21 @@ This file adds what is special about this repository.
 ## Before you submit images
 
 The media here are **not openly licensed** (see [Copyright](README.md#copyright)).
-Before you submit your own screenshots, **open an issue first** and
-describe what you want to add; the project decides case by case
-whether and how it can use them.
+Community screenshots and GIFs are welcome. The rules:
+
+1. **Open an issue first** (or attach the image to an issue) and say what
+   it shows; VanguardMod picks what fits the manual, website or social media.
+2. **Only your own work:** you took the screenshot / recorded the GIF
+   yourself, from VanguardMod. No images of other people's work.
+3. **Privacy:** no real player names other than yours (with your consent),
+   no IP addresses, no GUIDs, no chat with personal data — blur or crop.
+4. **Usage rights:** by submitting you allow VanguardMod to use, crop,
+   edit and publish the image without time limit and free of charge (manual,
+   website, release notes, social media). Like all media here it then
+   falls under the VanguardMod copyright notice in the README.
+5. **Credit:** you are named in the folder's `INDEX.md` (your nickname,
+   or anonymous if you prefer). Changed your mind? Open an issue — the
+   image is taken out of future versions.
 
 ## Adding or replacing a screenshot
 

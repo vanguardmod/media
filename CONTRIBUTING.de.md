@@ -11,9 +11,24 @@ Diese Datei ergänzt, was in diesem Repository besonders ist.
 
 Die Medien hier sind **nicht offen lizenziert** (siehe
 [Copyright](README.md#copyright)). Bevor du eigene Screenshots
-einreichst, **eröffne zuerst ein Issue** und beschreib, was du
-beitragen willst; das Projekt entscheidet im Einzelfall, ob und wie es
-sie nutzen kann.
+einreichst, gelten diese Regeln — Screenshots und GIFs aus der
+Community sind willkommen:
+
+1. **Zuerst ein Issue eröffnen** (oder das Bild an ein Issue hängen) und
+   sagen, was es zeigt; VanguardMod wählt aus, was zu Handbuch, Website
+   oder Social Media passt.
+2. **Nur eigene Aufnahmen:** Du hast den Screenshot bzw. das GIF selbst in
+   VanguardMod aufgenommen. Keine Bilder fremder Werke.
+3. **Datenschutz:** keine echten Spielernamen außer deinem (mit deiner
+   Zustimmung), keine IP-Adressen, keine GUIDs, kein Chat mit persönlichen
+   Daten — unkenntlich machen oder zuschneiden.
+4. **Nutzungsrechte:** Mit dem Einreichen erlaubst du VanguardMod, das Bild
+   zeitlich unbegrenzt und kostenlos zu nutzen, zuzuschneiden, zu bearbeiten
+   und zu veröffentlichen (Handbuch, Website, Release Notes, Social Media).
+   Wie alle Medien hier fällt es dann unter den Copyright-Hinweis im README.
+5. **Nennung:** Du wirst in der `INDEX.md` des Ordners genannt (mit
+   Nickname oder auf Wunsch anonym). Meinung geändert? Issue eröffnen —
+   das Bild fliegt aus künftigen Versionen.
 
 ## Screenshot hinzufügen oder ersetzen
 
