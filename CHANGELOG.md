@@ -13,13 +13,13 @@ to the date.
 
 ### Added
 
-- `menus/menus-adminpanel-{results,bans,chat}-{en,de}.png`: the v0.12.0 admin panel (RESULTS, BANS with UNBAN, ADMIN CHAT), level 5, EN and DE.
+- `website/`: German (`-de`) shots of the `/admin`, `/server-admin` and `/clan-admin` panels, the show-once API-key and invite-link modals, and the sign-in, registration, password-reset and 2FA pages (37 new PNGs), plus `website-admin-tracker-issues-full.png`. Since website staging 665c51b these follow the visitor's language.
 - `website/`: screenshots of every page of vanguardmod.com (131 new PNGs): home, news, servers, bans + detail, appeal form + "My appeals", tracker (projects, list, issue, report form), leaderboards, player profile, clans (list, page, invite), online manual (index, chapter), downloads, features, imprint, privacy, sign-in, registration, password reset, 2FA step, account page, the branded error pages 403/404/419/429/500/503, and the `/admin`, `/server-admin` and `/clan-admin` panels incl. the show-once API-key and invite-link modals. Desktop 1280x800 plus full-page variants, phone shots (390 px at 2x) of home, features, bans, account and the open menu; EN and DE where the site has both. Local demo data only; `website/INDEX.md` rewritten with page, language, site commit, data source and how each shot was made.
 - `gifs/website-*.gif` (13 GIFs + stills): language switch, phone menu, features page playing on scroll, appeal flow from the ban page, player link code, server-admin API key → show-once modal, admin ban search, manual search (EN/DE where it applies).
 
 ### Changed
 
-- `menus/menus-admin{,-l1}-{en,de}.png` re-shot for v0.12.0: INFO PANEL button, LAST RESULTS strip, hints moved to the second column.
+- `website/`: every page and panel shot re-taken from website staging 665c51b (UI fix sweep: icon-only phone topbar, stacked ban/server tables on phones, sticky footer, panel dates as `Y-m-d H:i`, narrower panel tables, ban id as ban title, server-admin ban status, WolfGuard ban list page, tracker DE texts, downloads manual labels). The ban detail and appeal shots now use a ban id from the demo set (the old ban detail shot showed the 404 page). Coming-soon and error 403/419/429/500/503 shots are unchanged. `website/INDEX.md` updated.
 - `website/website-features{,-de}.png` replaced by the 1280x800 viewport shot of the same page (the old 1280x1100 crop); the whole page is in the new `-full` files.
 - README: website shots may show the invented demo data set (names, documentation IPs, fake GUID hashes); folder description updated.
 
