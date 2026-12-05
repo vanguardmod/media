@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-grenade-kick.gif`, `fun-modes-party-panzer.gif`, `fun-modes-guided-rocket.gif`, `fun-modes-dynamite-chain.gif` (+ stills): fun-mode group B of mod v0.13.0 (explosives & projectiles), recorded on rig D, no HUD; every frame checked (no menu, console, debug or player name).
 - `gifs/fun-modes-kill-announcements.gif`, `fun-modes-killer-info.gif`, `fun-modes-crazy-gravity.gif` (+ stills): fun-mode group C of mod v0.13.0, recorded with Omni-bots on rig D; every frame checked (no menu, console, debug or non-bot name).
 
 - `menus/menus-adminpanel-{results,bans,chat}-{en,de}.png`: the v0.12.0 admin panel (RESULTS, BANS with UNBAN, ADMIN CHAT), level 5, EN and DE.
