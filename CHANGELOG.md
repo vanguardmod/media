@@ -13,6 +13,8 @@ to the date.
 
 ### Added
 
+- `menus/`: full v0.12.0 sweep from the release build, English and German (`-de`): main menu pages (PLAY with local source, HOST, REPLAYS, OPTIONS, PROFILE, EXIT), the ESC menu with the new ADMIN entry and its pages (VOTE + MISC/MAPS/PLAYERS, SERVER INFO, OPTIONS + GAME/VIEW/CONTROLS/SYSTEM, FAVORITE, DISCONNECT, EXIT), limbo (spectator and soldier), scoreboard, stats, top shots, quick chat, fireteam. Keyboard only; cursor parked; only bots and VGTester.
+- `console/console-admin-help{,-de}.png`, `console/console-admin-finger{,-de}.png` and German variants of `console-wg-status` / `console-vg-funinfo-cup`.
 - `gifs/fun-modes-play-dead.gif` (+ still): fun-mode group D of mod v0.13.0 (play dead), third-person view of the rig test client, no HUD; every frame checked (no menu, console, debug text, cursor or player name).
 - `gifs/fun-modes-admin-fun.gif` (+ still): admin fun commands `!pop` and `!launch` (mod v0.13.0), bots only, every frame checked.
 
@@ -27,6 +29,8 @@ to the date.
 
 ### Changed
 
+- `menus/menus-main.png`, `menus-mods.png`, `menus-changelog-newest.png`, `menus-credits-{en,de}.png`, `console/console-wg-status.png`, `console-vg-funinfo-cup.png`: re-shot with the v0.12.0 release build (German variants added).
+- `hitboxes/hitboxes-{standing,crouching,prone}-{front,side}.png`, `hitboxes-legacy-aabb-front.png`, `hitboxes-bot-moving.png`, `gifs/hitboxes-moving-compare.gif` (+ still): re-shot with the v0.12.0 overlay (the old dev overlay ignored the upper-body rotation and drew torso/head regions off the model when crouching, prone or looking up/down; vanguard#65). `hitboxes-bullet-traces.png` is unchanged (standing target, pitch 0: not affected).
 - `menus/menus-admin{,-l1}-{en,de}.png` re-shot for v0.12.0: INFO PANEL button, LAST RESULTS strip, hints moved to the second column.
 - `website/website-features{,-de}.png` replaced by the 1280x800 viewport shot of the same page (the old 1280x1100 crop); the whole page is in the new `-full` files.
 - README: website shots may show the invented demo data set (names, documentation IPs, fake GUID hashes); folder description updated.
