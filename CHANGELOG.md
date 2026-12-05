@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-drop-items.gif`, `-pick-any-weapon`, `-pack-throw`, `-adrenaline-share`, `-class-takeover`, `-uniform-steal-alive` (+ stills): fun-mode group A "items & classes" of mod v0.13.0, rig C, bots only (test client named [BOT]Hans); every frame checked (no menu, console, debug lines, cursor or real player name).
 - `menus/`: full v0.12.0 sweep from the release build, English and German (`-de`): main menu pages (PLAY with local source, HOST, REPLAYS, OPTIONS, PROFILE, EXIT), the ESC menu with the new ADMIN entry and its pages (VOTE + MISC/MAPS/PLAYERS, SERVER INFO, OPTIONS + GAME/VIEW/CONTROLS/SYSTEM, FAVORITE, DISCONNECT, EXIT), limbo (spectator and soldier), scoreboard, stats, top shots, quick chat, fireteam. Keyboard only; cursor parked; only bots and VGTester.
 - `console/console-admin-help{,-de}.png`, `console/console-admin-finger{,-de}.png` and German variants of `console-wg-status` / `console-vg-funinfo-cup`.
 - `gifs/fun-modes-play-dead.gif` (+ still): fun-mode group D of mod v0.13.0 (play dead), third-person view of the rig test client, no HUD; every frame checked (no menu, console, debug text, cursor or player name).
