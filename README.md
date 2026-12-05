@@ -15,7 +15,7 @@ so the book stays buildable from one repo.
 | `menus/` | In-game menus (main menu, changelog, admin menu, …) |
 | `console/` | Console output (banner, `vg_status`, `wg_status`, …) |
 | `config-builder/` | Config Builder GUI, English and German |
-| `website/` | vanguardmod.com pages |
+| `website/` | vanguardmod.com: every public page, account pages, error pages and the three admin panels; desktop (1280 px), full-page and phone (390 px) shots, EN + DE |
 | `gifs/` | Short animated GIFs of all topics (Config Builder, website, …); topic = file-name prefix, own `INDEX.md` |
 
 ## Conventions
@@ -33,6 +33,11 @@ so the book stays buildable from one repo.
   when the mod changes.
 - No player names other than test bots / `VGTester`, no IP addresses,
   no GUIDs in any image.
+  Exception for website shots: they are taken on a local copy of the site
+  with an invented demo data set (made-up player/clan names,
+  `@example.com` accounts, documentation IPs 203.0.113.x / 198.51.100.x,
+  fake ban ids and GUID hashes) — never real accounts or real data; see
+  `website/INDEX.md`.
 
 ## Contributing and changes
 
