@@ -11,6 +11,14 @@ to the date.
 
 ## [Unreleased]
 
+### Changed
+
+- `menus/menus-admin-{en,de}.png` replaced: admin menu after the v0.11.1 fixes (vanguard#63) at level 5, without the RECORD overlay and the spectator hints that showed through the old shots.
+
+### Added
+
+- `menus/menus-admin-l1-{en,de}.png`: the admin menu at level 1 with the greyed-out buttons; `menus/menus-changelog-ingame.png`: the in-game changelog window after the readability pass.
+
 ### Added
 
 - `gifs/*-still.png`: the still frame of every GIF (16 files, copied from the docs repo's `images/`), so all media are in one place; README and `gifs/INDEX.md` describe the convention.
