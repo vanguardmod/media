@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-grenade-kick.gif`, `fun-modes-party-panzer.gif`, `fun-modes-guided-rocket.gif`, `fun-modes-dynamite-chain.gif` (+ stills): fun-mode group B of mod v0.13.0 (explosives & projectiles), recorded on rig D, no HUD; every frame checked (no menu, console, debug or player name).
 - `gifs/fun-modes-{headshot-instagib,infinite-sprint,regeneration,knockback,fall-damage,fast-reload,map-gravity}.gif` (+ stills): the fun-mode pack features that had no media yet, recorded with the v0.11.1 release on rig B (Omni-bots, demo replay, freecam); every frame checked (no menu, console, debug, REPLAY/RECORD marker or non-bot name).
 - `console/console-fun-join-map-gravity.png`: the join line naming a map-set value (`(map: gravity 150; ...)`).
 - `gifs/fun-modes-kill-announcements.gif`, `fun-modes-killer-info.gif`, `fun-modes-crazy-gravity.gif` (+ stills): fun-mode group C of mod v0.13.0, recorded with Omni-bots on rig D; every frame checked (no menu, console, debug or non-bot name).
