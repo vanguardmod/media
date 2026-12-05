@@ -29,7 +29,9 @@ Community screenshots and GIFs are welcome. The rules:
 ## Adding or replacing a screenshot
 
 1. Put it into the matching folder (`hitboxes/`, `fun-modes/`, `menus/`,
-   `console/`, `config-builder/`, `website/`).
+   `console/`, `config-builder/`, `website/`). Animated GIFs go into
+   `gifs/` as `<topic>-<detail>[-de].gif` (3–8 s, max 800 px wide,
+   < 1.5 MB) with a line in `gifs/INDEX.md`.
 2. Name it `<topic>-<detail>[-de].png`, lowercase, hyphens; `-de` marks
    a German-UI variant. Text in the image? Provide the English **and**
    the German variant where the UI has both.

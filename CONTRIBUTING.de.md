@@ -33,7 +33,9 @@ Community sind willkommen:
 ## Screenshot hinzufügen oder ersetzen
 
 1. Leg ihn in den passenden Ordner (`hitboxes/`, `fun-modes/`, `menus/`,
-   `console/`, `config-builder/`, `website/`).
+   `console/`, `config-builder/`, `website/`). Animierte GIFs kommen nach
+   `gifs/` als `<thema>-<detail>[-de].gif` (3–8 s, max. 800 px breit,
+   < 1,5 MB) mit einer Zeile in `gifs/INDEX.md`.
 2. Nenn ihn `<thema>-<detail>[-de].png`, klein, mit Bindestrichen;
    `-de` markiert eine Variante mit deutscher Oberfläche. Text im Bild?
    Liefere die englische **und** die deutsche Variante, wo die

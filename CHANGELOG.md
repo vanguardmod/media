@@ -17,6 +17,13 @@ to the date.
 
 ### Added
 
+- `gifs/` folder for animated GIFs (one flat folder, topic as file-name
+  prefix, own `INDEX.md`; README layout, conventions and CONTRIBUTING
+  EN+DE updated) with
+  the first ten: Config Builder v0.7.0 profile → validation, language
+  switch, admin levels editor, export (EN + DE each, the language switch
+  once), and website staging downloads scroll (EN/DE) and docs
+  language switch.
 - `website/website-coming-soon.png` and `website-coming-soon-de.png`
   (coming-soon landing page in the current brand design, EN/DE, desktop).
 - `fun-modes/fun-modes-shove.png` and `fun-modes/fun-modes-goomba.png`
