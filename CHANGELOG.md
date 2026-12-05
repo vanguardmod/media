@@ -13,6 +13,8 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-kill-announcements.gif`, `fun-modes-killer-info.gif`, `fun-modes-crazy-gravity.gif` (+ stills): fun-mode group C of mod v0.13.0, recorded with Omni-bots on rig D; every frame checked (no menu, console, debug or non-bot name).
+
 - `menus/menus-adminpanel-{results,bans,chat}-{en,de}.png`: the v0.12.0 admin panel (RESULTS, BANS with UNBAN, ADMIN CHAT), level 5, EN and DE.
 - `website/`: screenshots of every page of vanguardmod.com (131 new PNGs): home, news, servers, bans + detail, appeal form + "My appeals", tracker (projects, list, issue, report form), leaderboards, player profile, clans (list, page, invite), online manual (index, chapter), downloads, features, imprint, privacy, sign-in, registration, password reset, 2FA step, account page, the branded error pages 403/404/419/429/500/503, and the `/admin`, `/server-admin` and `/clan-admin` panels incl. the show-once API-key and invite-link modals. Desktop 1280x800 plus full-page variants, phone shots (390 px at 2x) of home, features, bans, account and the open menu; EN and DE where the site has both. Local demo data only; `website/INDEX.md` rewritten with page, language, site commit, data source and how each shot was made.
 - `gifs/website-*.gif` (13 GIFs + stills): language switch, phone menu, features page playing on scroll, appeal flow from the ban page, player link code, server-admin API key → show-once modal, admin ban search, manual search (EN/DE where it applies).
