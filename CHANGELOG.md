@@ -13,10 +13,12 @@ to the date.
 
 ### Changed
 
+- `gifs/fun-modes-drag-bodies.gif` re-recorded (closer camera; the first cut ended on main-menu frames) and `gifs/fun-modes-shove.gif` re-cut (the first cut showed an admin centre-print); every frame of all fun-mode GIFs re-checked.
 - CONTRIBUTING (EN+DE): rules for community screenshots/GIFs — own work only, privacy, usage rights for VanguardMod, credit in INDEX.md.
 
 ### Added
 
+- `gifs/hitboxes-helmet-pop.gif` (first head hit knocks the helmet off) and helmet stills in `hitboxes/`: model with/without helmet, victim HUD head icon with/without helmet.
 - In-game fun-mode GIFs from test rig B (`gifs/fun-modes-{low-gravity,double-jump,throwing-knives,drag-bodies,goomba-stomp,shove}.gif`), only bots and the test name VGTester, rows in `gifs/INDEX.md`.
 - EN/DE screenshot pairs from the rig: `menus/menus-admin-{en,de}.png`
   (in-game admin menu, vanguard#54), `menus/menus-credits-{en,de}.png`
