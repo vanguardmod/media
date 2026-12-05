@@ -17,6 +17,11 @@ to the date.
 
 ### Added
 
+- EN/DE screenshot pairs from the rig: `menus/menus-admin-{en,de}.png`
+  (in-game admin menu, vanguard#54), `menus/menus-credits-{en,de}.png`
+  and `console/console-fun-join-{en,de}.png` (mod strings in English and
+  German, vanguard#55).
+
 - `gifs/` folder for animated GIFs (one flat folder, topic as file-name
   prefix, own `INDEX.md`; README layout, conventions and CONTRIBUTING
   EN+DE updated) with

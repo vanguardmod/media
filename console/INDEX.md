@@ -9,3 +9,5 @@
 | console-vg-funinfo-cup.png | `/vg_funinfo` on a cup server | v0.9.0-12-g44f5027 | oasis | `vg_fun 0` | 2026-12-05 |
 | console-vg-link-refused.png | `/vg_link ABCD-1234` refused: "Account linking is disabled on this server." | v0.9.0-12-g44f5027 | oasis | `vg_link_enable 0` | 2026-12-05 |
 | console-vg-link-sent.png | `/vg_link ABCD-1234` accepted on a local test server ("Link request sent ...") | v0.9.0-12-g44f5027 | oasis | `vg_link_enable 1` | 2026-12-05 |
+| console-fun-join-en.png | Client console: fun-mode join line, `/vg_funinfo` and `/vg_link` usage, English | v0.10.0 + i18n (vanguard#55) | oasis | `vg_fun 1`, double jump, shove 300, `cl_lang en` | 2026-12-05 |
+| console-fun-join-de.png | The same lines in German ("Spaßmodus: Doppelsprung, Schubsen (300) ...") | v0.10.0 + i18n (vanguard#55) | oasis | `vg_fun 1`, `cl_lang de` | 2026-12-05 |
