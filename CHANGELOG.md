@@ -29,6 +29,7 @@ to the date.
 
 ### Changed
 
+- `gifs/hitboxes-moving-compare.gif` (+ still) re-cut to 16:9 (640x360), the aspect the website and manual layouts expect.
 - `menus/menus-main.png`, `menus-mods.png`, `menus-changelog-newest.png`, `menus-credits-{en,de}.png`, `console/console-wg-status.png`, `console-vg-funinfo-cup.png`: re-shot with the v0.12.0 release build (German variants added).
 - `hitboxes/hitboxes-{standing,crouching,prone}-{front,side}.png`, `hitboxes-legacy-aabb-front.png`, `hitboxes-bot-moving.png`, `gifs/hitboxes-moving-compare.gif` (+ still): re-shot with the v0.12.0 overlay (the old dev overlay ignored the upper-body rotation and drew torso/head regions off the model when crouching, prone or looking up/down; vanguard#65). `hitboxes-bullet-traces.png` is unchanged (standing target, pitch 0: not affected).
 - `menus/menus-admin{,-l1}-{en,de}.png` re-shot for v0.12.0: INFO PANEL button, LAST RESULTS strip, hints moved to the second column.
