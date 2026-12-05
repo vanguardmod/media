@@ -1,0 +1,29 @@
+# Changelog
+
+All notable changes to the **VanguardMod media** repository are
+documented here.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+This repository has no releases; entries are grouped by date. Every
+change (new, replaced or removed images, convention changes) adds a
+line under `[Unreleased]`; when a batch is done, the section is renamed
+to the date.
+
+## [Unreleased]
+
+### Added
+
+- `CONTRIBUTING.md` / `CONTRIBUTING.de.md` (how to add or replace a
+  screenshot) and this changelog; README links both.
+
+## 2026-12-05
+
+### Added
+
+- Folder layout and conventions (file names, 1280x720, one `INDEX.md`
+  line per image, no player names / IPs / GUIDs).
+- Copyright notice: the media belong to VanguardMod, all rights
+  reserved (not covered by the GPL of mod and manual).
+- Screenshots: multi-region hitboxes, fun-mode features, main /
+  changelog / mods menus, server banner and status commands, Config
+  Builder in English and German.

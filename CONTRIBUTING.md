@@ -1,0 +1,35 @@
+# Contributing to VanguardMod media
+
+**Deutsch:** [CONTRIBUTING.de.md](CONTRIBUTING.de.md)
+
+The general rules (workflow, Conventional Commits, changelog, English +
+German, bug reports, security) are in the
+[organisation guide](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.md).
+This file adds what is special about this repository.
+
+## Before you submit images
+
+The media here are **not openly licensed** (see [Copyright](README.md#copyright)).
+Before you submit your own screenshots, **open an issue first** and
+describe what you want to add; the project decides case by case
+whether and how it can use them.
+
+## Adding or replacing a screenshot
+
+1. Put it into the matching folder (`hitboxes/`, `fun-modes/`, `menus/`,
+   `console/`, `config-builder/`, `website/`).
+2. Name it `<topic>-<detail>[-de].png`, lowercase, hyphens; `-de` marks
+   a German-UI variant. Text in the image? Provide the English **and**
+   the German variant where the UI has both.
+3. PNG, 1280x720 for in-game shots unless a crop is clearer.
+4. Add a line to the folder's `INDEX.md`: file, what it shows, mod
+   version, map, relevant cvars, date, so the shot can be reproduced.
+5. **No player names** other than test bots / `VGTester`, **no IP
+   addresses, no GUIDs**, no passwords or rcon passwords in the image
+   (check the console and the scoreboard).
+6. Add a line under `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md).
+7. If the manual uses the image, the [docs](https://github.com/vanguardmod/docs)
+   repository needs a matching change: it copies images into its own
+   `images/` folder.
+
+There is no build or CI here; a maintainer checks the images by eye.

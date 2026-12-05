@@ -29,6 +29,14 @@ so the book stays buildable from one repo.
 - No player names other than test bots / `VGTester`, no IP addresses,
   no GUIDs in any image.
 
+## Contributing and changes
+
+- What changed: [`CHANGELOG.md`](CHANGELOG.md).
+- How to add or replace a screenshot: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+  (Deutsch: [`CONTRIBUTING.de.md`](CONTRIBUTING.de.md)); general rules for
+  all VanguardMod repositories: the
+  [organisation guide](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.md).
+
 ## Copyright
 
 Copyright © VanguardMod. All rights reserved.
