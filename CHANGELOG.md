@@ -18,6 +18,7 @@ to the date.
 
 ### Added
 
+- `website/website-features{,-de}.png`: the new features page on staging (`/en/features`, `/de/features`).
 - `gifs/fun-modes-weapon-war-panzer.gif` and `gifs/hitboxes-moving-compare.gif` (stock boxes vs. multi-region hitboxes on a running bot).
 - `gifs/hitboxes-helmet-pop.gif` (first head hit knocks the helmet off) and helmet stills in `hitboxes/`: model with/without helmet, victim HUD head icon with/without helmet.
 - In-game fun-mode GIFs from test rig B (`gifs/fun-modes-{low-gravity,double-jump,throwing-knives,drag-bodies,goomba-stomp,shove}.gif`), only bots and the test name VGTester, rows in `gifs/INDEX.md`.
