@@ -18,6 +18,7 @@ to the date.
 
 ### Changed
 
+- `gifs/fun-modes-poison.gif` (+ still): re-recorded for the new poison vignette (vanguard feat/poison-vignette, artwork "Poison vignette: wahke"): the victim's view with the green screen edge fading in, pulsing under the red tick flashes and fading out when the poison wears off; full frame, HUD on, bots only (rig P); every frame checked (no menu, console, cursor, RECORD marker or non-bot name). Recipe in `gifs/INDEX.md`.
 - `menus/menus-esc-main{,-de}.png`, `menus/menus-admin-{en,de}.png`, `menus/menus-admin-l1-{en,de}.png`: re-shot with the mod v0.13.1 release build (same filenames and sizes). The ESC menu shows the complete logo with the full "VANGUARDMOD" ribbon, no grey line above ADMIN, and an underlined A. The admin menus' LAST RESULTS strip wraps long answers instead of cutting them off. Keyboard and relative mouse moves only, cursor parked off screen, bots and VGTester only; every shot checked.
 
 - `menus/menus-admin-{en,de}.png`, `menus/menus-adminfun{,-l3}-{en,de}.png`: genuine re-shoot with the v0.13.0 release build (same filenames and size 912x673): HUD off and the view on the sky, so no chat line, kill feed or name shows through the menu window; keyboard and relative mouse moves only, bots only, every frame checked.
