@@ -13,11 +13,13 @@ to the date.
 
 ### Added
 
+- `menus/menus-adminbots-en.png`, `menus-adminbots-de.png`: the new BOTS panel of the admin menu (mod v0.14.0, Omni-bot control: status, add/kick bots, min/max bots, difficulty, team modes), taken on the rig with Omni-bots and VGTester, keyboard path only, HUD hidden; every frame checked (no console, chat, popups or cursor).
 - `gifs/fun-modes-infinite-ammo.gif` (+ still) re-cut: the ammo-counter inset moved from the bottom right to the bottom left, because the features page's play/pause button sits on the bottom-right corner of every GIF card and hid the counter. Same recording, size and length.
 - `gifs/fun-modes-infinite-ammo.gif`, `fun-modes-damage-xp.gif`, `fun-modes-shootable.gif` (+ stills): the last three v0.13.0 fun cards of the features page that had no media (infinite ammo, XP for damage, shootable projectiles), recorded with the v0.13.0 release on rig F (Omni-bots, VGTester); every frame checked (no menu, console, chat, RECORD marker, cursor or non-bot name). Recipes in `gifs/INDEX.md`.
 
 ### Changed
 
+- `menus/menus-admin-en.png`, `menus-admin-de.png` re-shot for mod v0.14.0: the admin menu now has the BOTS ... button (MATCH column, hotkey B) and the MAP LIST moved down one row.
 - `menus/menus-esc-main{,-de}.png`, `menus/menus-admin-{en,de}.png`, `menus/menus-admin-l1-{en,de}.png`: re-shot with the mod v0.13.1 release build (same filenames and sizes). The ESC menu shows the complete logo with the full "VANGUARDMOD" ribbon, no grey line above ADMIN, and an underlined A. The admin menus' LAST RESULTS strip wraps long answers instead of cutting them off. Keyboard and relative mouse moves only, cursor parked off screen, bots and VGTester only; every shot checked.
 
 - `menus/menus-admin-{en,de}.png`, `menus/menus-adminfun{,-l3}-{en,de}.png`: genuine re-shoot with the v0.13.0 release build (same filenames and size 912x673): HUD off and the view on the sky, so no chat line, kill feed or name shows through the menu window; keyboard and relative mouse moves only, bots only, every frame checked.
