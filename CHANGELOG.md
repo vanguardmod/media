@@ -13,6 +13,9 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-weapon-war-{grenade,riflenade,flamethrower,poison,smoke,binoculars,pliers,mortar,smg,mg,pistol}.gif`, `fun-modes-missile-cam.gif`, `fun-modes-killer-cam.gif` (+ stills): the new v0.14.0 weapon wars, the rocket/mortar camera and the killer camera (vanguard#92), recorded on rig W with Omni-bots and VGTester; every frame checked (no menu, console, cursor, RECORD marker or non-bot name). Recipes in `gifs/INDEX.md`.
+- `fun-modes/fun-modes-rocket-cam.png`, `fun-modes-mortar-cam.png`, `fun-modes-killer-cam.png`: stills of the three cameras.
+- `menus/menus-adminfun-war-en.png`, `menus-adminfun-war-de.png`: the FUN panel with the WEAPON WAR and INSANITY rows (v0.14.0), EN and DE.
 - `README.md`: "Project repositories" table shared by all public VanguardMod READMEs (mod, manual, server-tools, pterodactyl, media, website).
 - `config-builder/config-builder-search{,-de}.png`, `-search-jump{,-de}.png`, `-admin-levels{,-de}.png`, `-validation{,-de}.png`: the Go config builder v0.10.0 (light theme, EN + DE): the always-visible search with the `tyranny` hits, the jump to `vg_fun_tyranny` with the yellow name flash and the greyed "needs vg_fun=1" rows, the admin levels page (Moderator), and the cup profile with `g_antilag` off and its validation warning. Taken on Xvfb from a build of server-tools `main` at 0.10.0; every shot checked (version 0.10.0 in the preview header, no cursor, menus, dialogs, console or stray windows). Recipe in `config-builder/INDEX.md`.
 - `menus/menus-adminbots-en.png`, `menus-adminbots-de.png`: the new BOTS panel of the admin menu (mod v0.14.0, Omni-bot control: status, add/kick bots, min/max bots, difficulty, team modes), taken on the rig with Omni-bots and VGTester, keyboard path only, HUD hidden; every frame checked (no console, chat, popups or cursor).
