@@ -11,15 +11,42 @@ to the date.
 
 ## [Unreleased]
 
+### Changed
+
+- `menus/menus-admin-{en,de}.png`, `menus/menus-adminfun{,-l3}-{en,de}.png`: genuine re-shoot with the v0.13.0 release build (same filenames and size 912x673): HUD off and the view on the sky, so no chat line, kill feed or name shows through the menu window; keyboard and relative mouse moves only, bots only, every frame checked.
+
+- `fun-modes/fun-modes-dog-tag-model.png`: re-shot with the v0.13.0 QA fix (vanguard#82); the dog tag now stands upright instead of lying flat. Same filename and size (616x346).
+
 ### Added
 
 - `website/`: German (`-de`) shots of the `/admin`, `/server-admin` and `/clan-admin` panels, the show-once API-key and invite-link modals, and the sign-in, registration, password-reset and 2FA pages (37 new PNGs), plus `website-admin-tracker-issues-full.png`. Since website staging 665c51b these follow the visitor's language.
+- `gifs/fun-modes-dog-tags.gif`, `-poison`, `-hurt-speed`, `-fear`, `-instant-spawn`, `-no-charge` (+ stills): the v0.13.0 fun features that had no media yet (dog tags, poison syringes, wounded players slower, fear, instant spawn, no charge cost), rig C, Omni-bots and VGTester only; every frame checked (no menu, console, debug text, cursor or real player name). Recipes in `gifs/INDEX.md`.
+- `fun-modes/fun-modes-dog-tag-model.png`: the dog tag (stock mine marker) lying in the world, the first visual check of the tag model.
+- `menus/menus-adminfun{,-l3}-{en,de}.png`: the v0.13.0 FUN panel of the admin menu (vanguard#76): all buttons live with "All players", and a level with only `pip pop` (others greyed, `all` off).
+- `gifs/fun-modes-drop-items.gif`, `-pick-any-weapon`, `-pack-throw`, `-adrenaline-share`, `-class-takeover`, `-uniform-steal-alive` (+ stills): fun-mode group A "items & classes" of mod v0.13.0, rig C, bots only (test client named [BOT]Hans); every frame checked (no menu, console, debug lines, cursor or real player name).
+- `menus/`: full v0.12.0 sweep from the release build, English and German (`-de`): main menu pages (PLAY with local source, HOST, REPLAYS, OPTIONS, PROFILE, EXIT), the ESC menu with the new ADMIN entry and its pages (VOTE + MISC/MAPS/PLAYERS, SERVER INFO, OPTIONS + GAME/VIEW/CONTROLS/SYSTEM, FAVORITE, DISCONNECT, EXIT), limbo (spectator and soldier), scoreboard, stats, top shots, quick chat, fireteam. Keyboard only; cursor parked; only bots and VGTester.
+- `console/console-admin-help{,-de}.png`, `console/console-admin-finger{,-de}.png` and German variants of `console-wg-status` / `console-vg-funinfo-cup`.
+- `gifs/fun-modes-play-dead.gif` (+ still): fun-mode group D of mod v0.13.0 (play dead), third-person view of the rig test client, no HUD; every frame checked (no menu, console, debug text, cursor or player name).
+- `gifs/fun-modes-admin-fun.gif` (+ still): admin fun commands `!pop` and `!launch` (mod v0.13.0), bots only, every frame checked.
+
+- `gifs/fun-modes-grenade-kick.gif`, `fun-modes-party-panzer.gif`, `fun-modes-guided-rocket.gif`, `fun-modes-dynamite-chain.gif` (+ stills): fun-mode group B of mod v0.13.0 (explosives & projectiles), recorded on rig D, no HUD; every frame checked (no menu, console, debug or player name).
+- `gifs/fun-modes-{headshot-instagib,infinite-sprint,regeneration,knockback,fall-damage,fast-reload,map-gravity}.gif` (+ stills): the fun-mode pack features that had no media yet, recorded with the v0.11.1 release on rig B (Omni-bots, demo replay, freecam); every frame checked (no menu, console, debug, REPLAY/RECORD marker or non-bot name).
+- `console/console-fun-join-map-gravity.png`: the join line naming a map-set value (`(map: gravity 150; ...)`).
+- `gifs/fun-modes-kill-announcements.gif`, `fun-modes-killer-info.gif`, `fun-modes-crazy-gravity.gif` (+ stills): fun-mode group C of mod v0.13.0, recorded with Omni-bots on rig D; every frame checked (no menu, console, debug or non-bot name).
+
+- `menus/menus-adminpanel-{results,bans,chat}-{en,de}.png`: the v0.12.0 admin panel (RESULTS, BANS with UNBAN, ADMIN CHAT), level 5, EN and DE.
 - `website/`: screenshots of every page of vanguardmod.com (131 new PNGs): home, news, servers, bans + detail, appeal form + "My appeals", tracker (projects, list, issue, report form), leaderboards, player profile, clans (list, page, invite), online manual (index, chapter), downloads, features, imprint, privacy, sign-in, registration, password reset, 2FA step, account page, the branded error pages 403/404/419/429/500/503, and the `/admin`, `/server-admin` and `/clan-admin` panels incl. the show-once API-key and invite-link modals. Desktop 1280x800 plus full-page variants, phone shots (390 px at 2x) of home, features, bans, account and the open menu; EN and DE where the site has both. Local demo data only; `website/INDEX.md` rewritten with page, language, site commit, data source and how each shot was made.
 - `gifs/website-*.gif` (13 GIFs + stills): language switch, phone menu, features page playing on scroll, appeal flow from the ban page, player link code, server-admin API key → show-once modal, admin ban search, manual search (EN/DE where it applies).
 
 ### Changed
 
 - `website/`: every page and panel shot re-taken from website staging 665c51b (UI fix sweep: icon-only phone topbar, stacked ban/server tables on phones, sticky footer, panel dates as `Y-m-d H:i`, narrower panel tables, ban id as ban title, server-admin ban status, WolfGuard ban list page, tracker DE texts, downloads manual labels). The ban detail and appeal shots now use a ban id from the demo set (the old ban detail shot showed the 404 page). Coming-soon and error 403/419/429/500/503 shots are unchanged. `website/INDEX.md` updated.
+- `menus/menus-adminfun{,-l3}-{en,de}.png` and `menus/menus-admin-{en,de}.png` cropped to the menu window (912x673): the originals showed a faint chat line ("... hat allen Funken unter die Füße gesprüht") under the window. Window content unchanged.
+- `menus/menus-admin-{en,de}.png`: re-shot on a fun server with the v0.13.0 candidate: new FUN ... button in the player column.
+- `gifs/hitboxes-moving-compare.gif` (+ still) re-cut to 16:9 (640x360), the aspect the website and manual layouts expect.
+- `menus/menus-main.png`, `menus-mods.png`, `menus-changelog-newest.png`, `menus-credits-{en,de}.png`, `console/console-wg-status.png`, `console-vg-funinfo-cup.png`: re-shot with the v0.12.0 release build (German variants added).
+- `hitboxes/hitboxes-{standing,crouching,prone}-{front,side}.png`, `hitboxes-legacy-aabb-front.png`, `hitboxes-bot-moving.png`, `gifs/hitboxes-moving-compare.gif` (+ still): re-shot with the v0.12.0 overlay (the old dev overlay ignored the upper-body rotation and drew torso/head regions off the model when crouching, prone or looking up/down; vanguard#65). `hitboxes-bullet-traces.png` is unchanged (standing target, pitch 0: not affected).
+- `menus/menus-admin{,-l1}-{en,de}.png` re-shot for v0.12.0: INFO PANEL button, LAST RESULTS strip, hints moved to the second column.
 - `website/website-features{,-de}.png` replaced by the 1280x800 viewport shot of the same page (the old 1280x1100 crop); the whole page is in the new `-full` files.
 - README: website shots may show the invented demo data set (names, documentation IPs, fake GUID hashes); folder description updated.
 
