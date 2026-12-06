@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `menus/menus-adminbots-en.png`, `menus-adminbots-de.png`: the new BOTS panel of the admin menu (mod v0.14.0, Omni-bot control: status, add/kick bots, min/max bots, difficulty, team modes), taken on the rig with Omni-bots and VGTester, keyboard path only, HUD hidden; every frame checked (no console, chat, popups or cursor).
 - `fun-modes/fun-modes-clip-model.png`: VanguardMod's own magazine models for `/vg_drop clip` (by wahke), Axis and Allied clip lying in the world, two real in-game shots side by side (960x540).
 - `gifs/fun-modes-clip-pickup.gif` (+ still): an Axis player ([BOT]Hans, second test client) drops a clip, VGTester walks over it and picks it up ("Picked up an Ammo Pack"); no bots on the server, every frame checked (no menu, console, chat/notify, cursor or non-bot name).
 - `gifs/fun-modes-infinite-ammo.gif` (+ still) re-cut: the ammo-counter inset moved from the bottom right to the bottom left, because the features page's play/pause button sits on the bottom-right corner of every GIF card and hid the counter. Same recording, size and length.
@@ -20,6 +21,7 @@ to the date.
 
 ### Changed
 
+- `menus/menus-admin-en.png`, `menus-admin-de.png` re-shot for mod v0.14.0: the admin menu now has the BOTS ... button (MATCH column, hotkey B) and the MAP LIST moved down one row.
 - `gifs/fun-modes-poison.gif` (+ still): re-recorded for the new poison vignette (vanguard feat/poison-vignette, artwork "Poison vignette: wahke"): the victim's view with the green screen edge fading in, pulsing under the red tick flashes and fading out when the poison wears off; full frame, HUD on, bots only (rig P); every frame checked (no menu, console, cursor, RECORD marker or non-bot name). Recipe in `gifs/INDEX.md`.
 - `fun-modes/fun-modes-dog-tag-model.png`: re-shot with VanguardMod's own dog tag models (by wahke) instead of the stock mine marker: Axis and Allied tag side by side, upright, hovering (now 960x540).
 - `gifs/fun-modes-dog-tags.gif` (+ still): re-recorded with the own dog tag model (hovering, spinning, bobbing) and the collect popup; now 640x360 like the other fun GIFs. Bots kicked after the kill, so no kill feed or chat; every frame checked.
