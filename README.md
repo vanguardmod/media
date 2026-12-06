@@ -17,6 +17,7 @@ so the book stays buildable from one repo.
 | `config-builder/` | Config Builder GUI, English and German |
 | `website/` | vanguardmod.com: every public page, account pages, error pages and the three admin panels; desktop (1280 px), full-page and phone (390 px) shots, EN + DE |
 | `gifs/` | Short animated GIFs of all topics (Config Builder, website, …); topic = file-name prefix, own `INDEX.md` |
+| `tools/` | Asset guide for model, texture and sound makers, plus our check scripts `md3check.py`, `tgacheck.py`, `wavcheck.py` (MIT); see below |
 
 ## Conventions
 
@@ -38,6 +39,26 @@ so the book stays buildable from one repo.
   `@example.com` accounts, documentation IPs 203.0.113.x / 198.51.100.x,
   fake ban ids and GUID hashes) — never real accounts or real data; see
   `website/INDEX.md`.
+
+## Making assets (models, textures, sounds)
+
+New 3D models, textures and sounds for the mod (first job: the Venom
+rotary gun) follow [`tools/ASSET-GUIDE.md`](tools/ASSET-GUIDE.md): which
+tools to use (linked to their official pages, licence and platform noted),
+what ET: Legacy expects from MD3, TGA and WAV files, the Venom checklist,
+and the rules on origin and licence. The check scripts next to it test an
+asset before it goes into the mod pk3.
+
+**Deutsch:** Neue Modelle, Texturen und Sounds für die Mod (erster Auftrag:
+die Rotationskanone Venom) richten sich nach
+[`tools/ASSET-GUIDE.de.md`](tools/ASSET-GUIDE.de.md): welche Werkzeuge
+(verlinkt auf die offiziellen Seiten, mit Lizenz und Plattform), was
+ET: Legacy von MD3-, TGA- und WAV-Dateien erwartet, die Venom-Checkliste und
+die Regeln zu Herkunft und Lizenz. Die Prüfskripte daneben testen ein Asset,
+bevor es ins Mod-pk3 kommt.
+
+This repository never contains third-party programs, add-ons or game
+assets; the guide only links to the official sources.
 
 ## Contributing and changes
 
@@ -73,6 +94,10 @@ and website use them with the project's permission. Anyone else (press,
 reviews, community sites) needs permission first; ask on the
 [VanguardMod Discord](https://discord.gg/umnM8wVrth) or, once the site is
 live, via the issue tracker on [vanguardmod.com](https://vanguardmod.com).
+
+Exception: the scripts in [`tools/`](tools/) (`*.py`, including the tests)
+are our own code under the MIT licence (header in each file). The asset
+guide itself is part of the media and covered by the notice above.
 
 Game content visible in the screenshots (maps, models, textures, fonts)
 remains the property of its respective owners (id Software / Splash Damage,
