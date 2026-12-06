@@ -20,6 +20,7 @@ to the date.
 
 ### Changed
 
+- `gifs/fun-modes-poison.gif` (+ still): re-recorded for the new poison vignette (vanguard feat/poison-vignette, artwork "Poison vignette: wahke"): the victim's view with the green screen edge fading in, pulsing under the red tick flashes and fading out when the poison wears off; full frame, HUD on, bots only (rig P); every frame checked (no menu, console, cursor, RECORD marker or non-bot name). Recipe in `gifs/INDEX.md`.
 - `fun-modes/fun-modes-dog-tag-model.png`: re-shot with VanguardMod's own dog tag models (by wahke) instead of the stock mine marker: Axis and Allied tag side by side, upright, hovering (now 960x540).
 - `gifs/fun-modes-dog-tags.gif` (+ still): re-recorded with the own dog tag model (hovering, spinning, bobbing) and the collect popup; now 640x360 like the other fun GIFs. Bots kicked after the kill, so no kill feed or chat; every frame checked.
 - `gifs/fun-modes-drop-items.gif` (+ still): re-recorded; the dropped clip now shows the own Thompson-style magazine model instead of the field ops ammo pack. No bots on the server, every frame checked.
