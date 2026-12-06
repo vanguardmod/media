@@ -11,6 +11,10 @@ to the date.
 
 ## [Unreleased]
 
+### Changed
+
+- `menus/menus-esc-main{,-de}.png`, `menus-esc-player{,-de}.png`: re-shot with the published mod v0.15.0, so the version label under the logo reads v0.15.0 (it showed v0.14.0 / v0.13.1); `menus-esc-options-controls{,-de}.png`: re-shot with the fourth button VANGUARDMOD of the Controls page (the v0.12.0 shot had three). Every frame checked (no console, chat, cursor, HUD or player names).
+
 ### Added
 
 - `progress/progress-skill-rating{,-de}.png`, `progress-prestige{,-de}.png` (new folder `progress/`, own `INDEX.md`): the scoreboard's Skill Rating view (SR column, win probability, map bias) and Prestige view for mod v0.15.0, whose release builds now carry XP save, prestige and skill rating; EN + DE, v0.15.0 release build, VGTester and Omni-bots, every image checked (no console, chat/notify, cursor, environment-awareness marker or non-bot name).
