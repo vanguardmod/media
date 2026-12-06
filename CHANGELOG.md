@@ -13,6 +13,8 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-dog-tags.gif`, `-poison`, `-hurt-speed`, `-fear`, `-instant-spawn`, `-no-charge` (+ stills): the v0.13.0 fun features that had no media yet (dog tags, poison syringes, wounded players slower, fear, instant spawn, no charge cost), rig C, Omni-bots and VGTester only; every frame checked (no menu, console, debug text, cursor or real player name). Recipes in `gifs/INDEX.md`.
+- `fun-modes/fun-modes-dog-tag-model.png`: the dog tag (stock mine marker) lying in the world, the first visual check of the tag model.
 - `menus/menus-adminfun{,-l3}-{en,de}.png`: the v0.13.0 FUN panel of the admin menu (vanguard#76): all buttons live with "All players", and a level with only `pip pop` (others greyed, `all` off).
 - `gifs/fun-modes-drop-items.gif`, `-pick-any-weapon`, `-pack-throw`, `-adrenaline-share`, `-class-takeover`, `-uniform-steal-alive` (+ stills): fun-mode group A "items & classes" of mod v0.13.0, rig C, bots only (test client named [BOT]Hans); every frame checked (no menu, console, debug lines, cursor or real player name).
 - `menus/`: full v0.12.0 sweep from the release build, English and German (`-de`): main menu pages (PLAY with local source, HOST, REPLAYS, OPTIONS, PROFILE, EXIT), the ESC menu with the new ADMIN entry and its pages (VOTE + MISC/MAPS/PLAYERS, SERVER INFO, OPTIONS + GAME/VIEW/CONTROLS/SYSTEM, FAVORITE, DISCONNECT, EXIT), limbo (spectator and soldier), scoreboard, stats, top shots, quick chat, fireteam. Keyboard only; cursor parked; only bots and VGTester.
@@ -31,6 +33,7 @@ to the date.
 
 ### Changed
 
+- `menus/menus-adminfun{,-l3}-{en,de}.png` and `menus/menus-admin-{en,de}.png` cropped to the menu window (912x673): the originals showed a faint chat line ("... hat allen Funken unter die Füße gesprüht") under the window. Window content unchanged.
 - `menus/menus-admin-{en,de}.png`: re-shot on a fun server with the v0.13.0 candidate: new FUN ... button in the player column.
 - `gifs/hitboxes-moving-compare.gif` (+ still) re-cut to 16:9 (640x360), the aspect the website and manual layouts expect.
 - `menus/menus-main.png`, `menus-mods.png`, `menus-changelog-newest.png`, `menus-credits-{en,de}.png`, `console/console-wg-status.png`, `console-vg-funinfo-cup.png`: re-shot with the v0.12.0 release build (German variants added).
