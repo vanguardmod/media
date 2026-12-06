@@ -13,6 +13,8 @@ to the date.
 
 ### Changed
 
+- `menus/menus-admin-{en,de}.png`, `menus/menus-adminfun{,-l3}-{en,de}.png`: genuine re-shoot with the v0.13.0 release build (same filenames and size 912x673): HUD off and the view on the sky, so no chat line, kill feed or name shows through the menu window; keyboard and relative mouse moves only, bots only, every frame checked.
+
 - `fun-modes/fun-modes-dog-tag-model.png`: re-shot with the v0.13.0 QA fix (vanguard#82); the dog tag now stands upright instead of lying flat. Same filename and size (616x346).
 
 ### Added
