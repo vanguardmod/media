@@ -23,6 +23,7 @@ to the date.
 
 ### Changed
 
+- `fun-modes/fun-modes-dog-tag-model.png`: re-shot with wahke's brightened allied dog tag texture (lighter, greyer olive plates for visibility in shadow, vanguard#95). Same size (960x540), Axis left, Allies right, sunlit floor on oasis (rig T), tag frames picked from a 0.05 s burst; checked (no HUD, crosshair, menu or name).
 - `README.md`: permission requests go to the VanguardMod Discord until the website (and its issue tracker) is live; vanguardmod.com still shows "coming soon".
 - `config-builder/config-builder-identity{,-de}.png` re-shot with the Go config builder v0.10.0 (start page with the cup profile, search field above the tab list); same file names, now 1320x860. The v0.7.0 config-builder GIFs in `gifs/` stay as a record of the former Python UI; the manual no longer uses them.
 - `menus/menus-admin-en.png`, `menus-admin-de.png` re-shot for mod v0.14.0: the admin menu now has the BOTS ... button (MATCH column, hotkey B) and the MAP LIST moved down one row.
