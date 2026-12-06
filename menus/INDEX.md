@@ -86,3 +86,5 @@
 | menus-fireteam-de.png | Fireteam menu (`mp_fireteamadmin`): create (German) | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang de`, team player | 2026-12-05 |
 | menus-credits-en.png | CREDITS (key D) from the main menu | v0.12.0 release build | - | `cl_lang en` | 2026-12-05 |
 | menus-credits-de.png | CREDITS (key D) from the main menu (German) | v0.12.0 release build | - | `cl_lang de` | 2026-12-05 |
+| menus-adminfun-war-en.png | FUN panel of the admin menu (v0.14.0) with the new WEAPON WAR row (16 modes + OFF) and INSANITY row (12 switches); the running war (SMG) and the switches that are on are framed in green; cropped to the panel (912x672) so the menu cursor is outside | vanguard#92 (v0.14.0 candidate) | oasis | `vg_fun 1`, `!war mp40`, `!insanity guided 1`, `!insanity ammo off`; `/vg_adminmenu fun` | 2026-12-06 |
+| menus-adminfun-war-de.png | Same panel in German (ADMIN-SPASS, WAFFENKRIEG, INSANITY) | vanguard#92 (v0.14.0 candidate) | oasis | `cl_lang de`, same server state | 2026-12-06 |
