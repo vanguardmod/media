@@ -17,6 +17,9 @@ to the date.
 
 ### Added
 
+- `banners/banners-positions{-en,-de}.png`, `banners-console{-en,-de}.png` (new folder `banners/`, own `INDEX.md`): the rotating server banners of mod v0.16.0 in all five positions (top, popup, centre, chat at once; console) with the official fun-server banner file, EN + DE (German `text_de` picked by `cl_lang de`); real client, every image checked (no cursor, debug marker or non-bot name; console only in the console shots).
+- `menus/menus-adminbanners-{en,de}.png`, `menus-adminlevels-{en,de}.png`: the new BANNERS and LEVELS pages of the admin menu (v0.16.0 candidate), genuine keyboard/relative-mouse run, cropped to the menu window; checked.
+- `README.md`: `banners/` in the layout table.
 - `progress/progress-skill-rating{,-de}.png`, `progress-prestige{,-de}.png` (new folder `progress/`, own `INDEX.md`): the scoreboard's Skill Rating view (SR column, win probability, map bias) and Prestige view for mod v0.15.0, whose release builds now carry XP save, prestige and skill rating; EN + DE, v0.15.0 release build, VGTester and Omni-bots, every image checked (no console, chat/notify, cursor, environment-awareness marker or non-bot name).
 - `fun-modes/fun-modes-trip-mine-killfeed{,-de}.png`: a trip mine kill in the kill feed with the trip mine icon (mod v0.15.0), EN + DE, checked.
 - `README.md`: `progress/` in the layout table.
