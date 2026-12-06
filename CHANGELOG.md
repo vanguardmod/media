@@ -13,12 +13,15 @@ to the date.
 
 ### Changed
 
+- `menus/menus-esc-main{,-de}.png`, `menus/menus-admin-{en,de}.png`, `menus/menus-admin-l1-{en,de}.png`: re-shot with the mod v0.13.1 release build (same filenames and sizes). The ESC menu shows the complete logo with the full "VANGUARDMOD" ribbon, no grey line above ADMIN, and an underlined A. The admin menus' LAST RESULTS strip wraps long answers instead of cutting them off. Keyboard and relative mouse moves only, cursor parked off screen, bots and VGTester only; every shot checked.
+
 - `menus/menus-admin-{en,de}.png`, `menus/menus-adminfun{,-l3}-{en,de}.png`: genuine re-shoot with the v0.13.0 release build (same filenames and size 912x673): HUD off and the view on the sky, so no chat line, kill feed or name shows through the menu window; keyboard and relative mouse moves only, bots only, every frame checked.
 
 - `fun-modes/fun-modes-dog-tag-model.png`: re-shot with the v0.13.0 QA fix (vanguard#82); the dog tag now stands upright instead of lying flat. Same filename and size (616x346).
 
 ### Added
 
+- `menus/menus-esc-player{,-de}.png`: the ESC menu of a player without an admin level (no ADMIN row; logo and version label right under EXIT), mod v0.13.1 release build.
 - `website/`: German (`-de`) shots of the `/admin`, `/server-admin` and `/clan-admin` panels, the show-once API-key and invite-link modals, and the sign-in, registration, password-reset and 2FA pages (37 new PNGs), plus `website-admin-tracker-issues-full.png`. Since website staging 665c51b these follow the visitor's language.
 - `gifs/fun-modes-dog-tags.gif`, `-poison`, `-hurt-speed`, `-fear`, `-instant-spawn`, `-no-charge` (+ stills): the v0.13.0 fun features that had no media yet (dog tags, poison syringes, wounded players slower, fear, instant spawn, no charge cost), rig C, Omni-bots and VGTester only; every frame checked (no menu, console, debug text, cursor or real player name). Recipes in `gifs/INDEX.md`.
 - `fun-modes/fun-modes-dog-tag-model.png`: the dog tag (stock mine marker) lying in the world, the first visual check of the tag model.
