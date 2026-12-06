@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `config-builder/config-builder-admin-greeting{,-de}.png`: admin levels editor of Config Builder v0.10.2 with the greeting drawn in ET colours (Go GUI, Xvfb, EN and DE); checked: no cursor, caret, stray window or debug output.
 - `gifs/fun-modes-weapon-war-{grenade,riflenade,flamethrower,poison,smoke,binoculars,pliers,mortar,smg,mg,pistol}.gif`, `fun-modes-missile-cam.gif`, `fun-modes-killer-cam.gif` (+ stills): the new v0.14.0 weapon wars, the rocket/mortar camera and the killer camera (vanguard#92), recorded on rig W with Omni-bots and VGTester; every frame checked (no menu, console, cursor, RECORD marker or non-bot name). Recipes in `gifs/INDEX.md`.
 - `fun-modes/fun-modes-rocket-cam.png`, `fun-modes-mortar-cam.png`, `fun-modes-killer-cam.png`: stills of the three cameras.
 - `menus/menus-adminfun-war-en.png`, `menus-adminfun-war-de.png`: the FUN panel with the WEAPON WAR and INSANITY rows (v0.14.0), EN and DE.
@@ -26,6 +27,7 @@ to the date.
 
 ### Changed
 
+- `config-builder/config-builder-identity{,-de}.png`: re-shot with Config Builder v0.10.2 (Go GUI) showing the new ET colour-code preview under sv_hostname, g_motd and the MOTD lines (was v0.5.0, Python GUI).
 - `fun-modes/fun-modes-dog-tag-model.png`: re-shot with wahke's brightened allied dog tag texture (lighter, greyer olive plates for visibility in shadow, vanguard#95). Same size (960x540), Axis left, Allies right, sunlit floor on oasis (rig T), tag frames picked from a 0.05 s burst; checked (no HUD, crosshair, menu or name).
 - `README.md`: permission requests go to the VanguardMod Discord until the website (and its issue tracker) is live; vanguardmod.com still shows "coming soon".
 - `config-builder/config-builder-identity{,-de}.png` re-shot with the Go config builder v0.10.0 (start page with the cup profile, search field above the tab list); same file names, now 1320x860. The v0.7.0 config-builder GIFs in `gifs/` stay as a record of the former Python UI; the manual no longer uses them.
