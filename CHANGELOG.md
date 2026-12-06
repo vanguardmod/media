@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `README.md`: "Project repositories" table shared by all public VanguardMod READMEs (mod, manual, server-tools, pterodactyl, media, website).
 - `config-builder/config-builder-search{,-de}.png`, `-search-jump{,-de}.png`, `-admin-levels{,-de}.png`, `-validation{,-de}.png`: the Go config builder v0.10.0 (light theme, EN + DE): the always-visible search with the `tyranny` hits, the jump to `vg_fun_tyranny` with the yellow name flash and the greyed "needs vg_fun=1" rows, the admin levels page (Moderator), and the cup profile with `g_antilag` off and its validation warning. Taken on Xvfb from a build of server-tools `main` at 0.10.0; every shot checked (version 0.10.0 in the preview header, no cursor, menus, dialogs, console or stray windows). Recipe in `config-builder/INDEX.md`.
 - `menus/menus-adminbots-en.png`, `menus-adminbots-de.png`: the new BOTS panel of the admin menu (mod v0.14.0, Omni-bot control: status, add/kick bots, min/max bots, difficulty, team modes), taken on the rig with Omni-bots and VGTester, keyboard path only, HUD hidden; every frame checked (no console, chat, popups or cursor).
 - `fun-modes/fun-modes-clip-model.png`: VanguardMod's own magazine models for `/vg_drop clip` (by wahke), Axis and Allied clip lying in the world, two real in-game shots side by side (960x540).
@@ -22,6 +23,7 @@ to the date.
 
 ### Changed
 
+- `README.md`: permission requests go to the VanguardMod Discord until the website (and its issue tracker) is live; vanguardmod.com still shows "coming soon".
 - `config-builder/config-builder-identity{,-de}.png` re-shot with the Go config builder v0.10.0 (start page with the cup profile, search field above the tab list); same file names, now 1320x860. The v0.7.0 config-builder GIFs in `gifs/` stay as a record of the former Python UI; the manual no longer uses them.
 - `menus/menus-admin-en.png`, `menus-admin-de.png` re-shot for mod v0.14.0: the admin menu now has the BOTS ... button (MATCH column, hotkey B) and the MAP LIST moved down one row.
 - `gifs/fun-modes-poison.gif` (+ still): re-recorded for the new poison vignette (vanguard feat/poison-vignette, artwork "Poison vignette: wahke"): the victim's view with the green screen edge fading in, pulsing under the red tick flashes and fading out when the poison wears off; full frame, HUD on, bots only (rig P); every frame checked (no menu, console, cursor, RECORD marker or non-bot name). Recipe in `gifs/INDEX.md`.

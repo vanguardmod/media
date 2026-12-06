@@ -47,6 +47,21 @@ so the book stays buildable from one repo.
   all VanguardMod repositories: the
   [organisation guide](https://github.com/vanguardmod/.github/blob/main/CONTRIBUTING.md).
 
+## Project repositories
+
+<!-- Keep this table identical in every public VanguardMod README
+     (vanguard, docs, server-tools, media, pterodactyl, org profile);
+     only public repositories, the website and the manual. -->
+
+| Repo | What |
+|---|---|
+| [vanguardmod/vanguard](https://github.com/vanguardmod/vanguard) | The mod. GPL-3.0-or-later. Releases: <https://github.com/vanguardmod/vanguard/releases> |
+| [vanguardmod/docs](https://github.com/vanguardmod/docs) | The manual, English and German (AsciiDoc → PDF/HTML). Releases: <https://github.com/vanguardmod/docs/releases> |
+| [vanguardmod/server-tools](https://github.com/vanguardmod/server-tools) | Tools for server operators: the config builder (GUI + CLI for `server.cfg`) and the updater `vanguard-update` |
+| [vanguardmod/pterodactyl](https://github.com/vanguardmod/pterodactyl) | Pterodactyl egg and Docker image (`ghcr.io/vanguardmod/gameserver`) for VanguardMod game servers (in preparation). MIT |
+| [vanguardmod/media](https://github.com/vanguardmod/media) | Screenshots and GIFs used by the manual and the website (this repository). All rights reserved |
+| [vanguardmod.com](https://vanguardmod.com) | Website. Downloads, online manual, public server list and WolfGuard ban list are being rolled out (the live site still shows "coming soon") |
+
 ## Copyright
 
 Copyright © VanguardMod. All rights reserved.
@@ -55,8 +70,9 @@ The screenshots and media in this repository belong to the VanguardMod
 project. They are **not** covered by the GPL of the mod or the manual.
 VanguardMod's own manual ([vanguardmod/docs](https://github.com/vanguardmod/docs))
 and website use them with the project's permission. Anyone else (press,
-reviews, community sites) needs permission first; ask via the issue tracker
-on [vanguardmod.com](https://vanguardmod.com).
+reviews, community sites) needs permission first; ask on the
+[VanguardMod Discord](https://discord.gg/umnM8wVrth) or, once the site is
+live, via the issue tracker on [vanguardmod.com](https://vanguardmod.com).
 
 Game content visible in the screenshots (maps, models, textures, fonts)
 remains the property of its respective owners (id Software / Splash Damage,
