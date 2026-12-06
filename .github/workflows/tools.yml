@@ -30,7 +30,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        # ubuntu-24.04, not -latest: setup-python has no 3.9 build for the
+        # newer runner image, and 3.9 is the version we must keep working.
+        os: [ubuntu-24.04, windows-latest]
         python: ["3.9", "3.13"]
     steps:
       - name: Checkout
