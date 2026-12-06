@@ -32,6 +32,10 @@ to the date.
 
 ### Changed
 
+- `gifs/fun-modes-dog-tags.gif` (+ still): re-recorded with the v0.14.0 release branch and wahke's brightened allied dog tag (vanguard#95): an Allied and two Axis tags spin and bob on sand, VGTester collects the Allied one. HUD, popups and crosshair off (`cg_draw2D 0`), so the old "Kill confirmed" popup and XP line are gone; palette weighted on the tags so the team colours (light grey-green / blue badge, grey / red badge) survive the GIF. Every frame checked (no menu, console, chat, notify text, cursor or name). Recipe in `gifs/INDEX.md`.
+- `gifs/fun-modes-killer-cam.gif` (+ still) and `fun-modes/fun-modes-killer-cam.png`: re-shot without kill feed, respawn text or HUD (`cg_draw2D 0`): VGTester is shot in the Axis spawn and the view follows the Axis bot that killed him for 4 s, then returns to the body; 25 frames at 200 ms (was 4 frames at 1 s with the banner, "Killed by" and the respawn lines). Every frame checked.
+- `menus/menus-adminfun-war-en.png`, `menus-adminfun-war-de.png`: re-shot with the VENOM buttons (WEAPON WAR row: 17 modes + OFF; INSANITY row: 13 switches), same names and size (912x672), so the manual and README links stay valid.
+
 - `config-builder/config-builder-identity{,-de}.png`: re-shot with Config Builder v0.10.2 (Go GUI) showing the new ET colour-code preview under sv_hostname, g_motd and the MOTD lines (was v0.5.0, Python GUI).
 - `fun-modes/fun-modes-dog-tag-model.png`: re-shot with wahke's brightened allied dog tag texture (lighter, greyer olive plates for visibility in shadow, vanguard#95). Same size (960x540), Axis left, Allies right, sunlit floor on oasis (rig T), tag frames picked from a 0.05 s burst; checked (no HUD, crosshair, menu or name).
 - `README.md`: permission requests go to the VanguardMod Discord until the website (and its issue tracker) is live; vanguardmod.com still shows "coming soon".
