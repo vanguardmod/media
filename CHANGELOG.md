@@ -17,6 +17,7 @@ to the date.
 
 ### Added
 
+- `fun-modes/fun-modes-hns-{hide,blind,radar-ping,round-end}{,-de}.png` and `gifs/fun-modes-hns-release{,-de}.gif` (+ stills): the new fun mode Hide 'n Seek (planned mod v0.16.0): hider's countdown, seeker's blindfold, radar ping after a taunt, round-end banner, and the moment the blindfold lifts; EN + DE, oasis, VGTester and Omni-bots, every frame checked (no console, chat/notify, cursor or non-bot name).
 - `progress/progress-skill-rating{,-de}.png`, `progress-prestige{,-de}.png` (new folder `progress/`, own `INDEX.md`): the scoreboard's Skill Rating view (SR column, win probability, map bias) and Prestige view for mod v0.15.0, whose release builds now carry XP save, prestige and skill rating; EN + DE, v0.15.0 release build, VGTester and Omni-bots, every image checked (no console, chat/notify, cursor, environment-awareness marker or non-bot name).
 - `fun-modes/fun-modes-trip-mine-killfeed{,-de}.png`: a trip mine kill in the kill feed with the trip mine icon (mod v0.15.0), EN + DE, checked.
 - `README.md`: `progress/` in the layout table.
