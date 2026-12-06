@@ -13,6 +13,7 @@ so the book stays buildable from one repo.
 | `hitboxes/` | Hitbox visualisation (stand / crouch / prone, head / body / legs), bullet traces |
 | `fun-modes/` | Fun-mode features (throwing knives, double jump, weapon wars, …) |
 | `menus/` | In-game menus (main menu, changelog, admin menu, …) |
+| `progress/` | XP save, prestige and skill rating: the scoreboard's Skill Rating and Prestige views, English and German |
 | `console/` | Console output (banner, `vg_status`, `wg_status`, …) |
 | `config-builder/` | Config Builder GUI, English and German |
 | `website/` | vanguardmod.com: every public page, account pages, error pages and the three admin panels; desktop (1280 px), full-page and phone (390 px) shots, EN + DE |

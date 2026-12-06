@@ -13,6 +13,9 @@ to the date.
 
 ### Added
 
+- `progress/progress-skill-rating{,-de}.png`, `progress-prestige{,-de}.png` (new folder `progress/`, own `INDEX.md`): the scoreboard's Skill Rating view (SR column, win probability, map bias) and Prestige view for mod v0.15.0, whose release builds now carry XP save, prestige and skill rating; EN + DE, v0.15.0 release build, VGTester and Omni-bots, every image checked (no console, chat/notify, cursor, environment-awareness marker or non-bot name).
+- `fun-modes/fun-modes-trip-mine-killfeed{,-de}.png`: a trip mine kill in the kill feed with the trip mine icon (mod v0.15.0), EN + DE, checked.
+- `README.md`: `progress/` in the layout table.
 - `fun-modes/fun-modes-trip-mine.png`: the fun-mode trip mine (vanguard#105, planned v0.15.0), armed on a wall with its wire, Axis (red rope) and Allied (blue rope) side by side; real client, no HUD/crosshair, checked. Recipe in `fun-modes/INDEX.md`.
 - `menus/menus-controls-vanguardmod-{en,de}.png`, `menus-controls-vanguardmod-button-{en,de}.png`: the new key bindings page Options → Controls → VANGUARDMOD (mod v0.15.0 candidate, vanguard#99) with the manual's suggested keys bound, and the Controls menu with its new fourth button; real client, keyboard path only, cropped to the menu window; every image checked (no console, chat, cursor or non-bot name; only faint bot names behind the window).
 - `fun-modes/fun-modes-dogtag-{scoreboard,stats,award}{,-de}.png`: dog tags in the ET player stats (vanguard#101, planned v0.15.0): scoreboard column Tags/Marken, +stats row Dog tags/Hundemarken, intermission award Soul Collector/Seelensammler; EN + DE, rig with Omni-bots and VGTester, every image checked (no console, chat/notify, cursor or non-bot name). Recipe in `fun-modes/INDEX.md`.
