@@ -34,6 +34,7 @@ to the date.
 
 ### Changed
 
+- `menus/menus-credits-{en,de}.png` re-shot for the v0.15.0 credits layout (vanguard#103): the v0.14.0 release check found ARTWORK / GRAFIK squeezed against BUILT ON. Now taken through the real path (main menu, hotkey D, keyboard only) instead of `show_menu` over the in-game ESC menu, so no side panel and no version label are in the picture. Every image checked (no console, chat, cursor, debug output or player name).
 - `menus/menus-esc-main{,-de}.png` re-shot with the released mod v0.14.0 (version label v0.14.0 instead of v0.13.1); `menus/menus-credits-{en,de}.png` re-shot with v0.14.0 so they show the new ARTWORK / GRAFIK block (own dog tag and clip models, poison vignette by wahke). Every image checked (no console, chat, cursor or debug output).
 - `README.md`: the pterodactyl row of the Project repositories table no longer says "in preparation" (egg released).
 - `gifs/fun-modes-dog-tags.gif` (+ still): re-recorded with the v0.14.0 release branch and wahke's brightened allied dog tag (vanguard#95): an Allied and two Axis tags spin and bob on sand, VGTester collects the Allied one. HUD, popups and crosshair off (`cg_draw2D 0`), so the old "Kill confirmed" popup and XP line are gone; palette weighted on the tags so the team colours (light grey-green / blue badge, grey / red badge) survive the GIF. Every frame checked (no menu, console, chat, notify text, cursor or name). Recipe in `gifs/INDEX.md`.
