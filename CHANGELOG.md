@@ -13,6 +13,7 @@ to the date.
 
 ### Changed
 
+- `fun-modes/fun-modes-trip-mine.png`, `fun-modes-trip-mine-hud{,-de}.png`, `gifs/fun-modes-trip-mine-switch{,-de}.gif` (+ stills): re-shot with the trip mine alignment fix (vanguard#120, planned mod v0.16.0): the mine now stands flush on the wall with its fuse pointing out and the wire leaving from the fuse (the old shots showed it lying sideways, half inside the wall). Same recipes; EN + DE; every frame checked (no console, chat/notify, cursor or non-bot name). The kill feed and limbo shots show no placed mine and stay.
 - `menus/menus-esc-main{,-de}.png`, `menus-esc-player{,-de}.png`: re-shot with the published mod v0.15.0, so the version label under the logo reads v0.15.0 (it showed v0.14.0 / v0.13.1); `menus-esc-options-controls{,-de}.png`: re-shot with the fourth button VANGUARDMOD of the Controls page (the v0.12.0 shot had three). Every frame checked (no console, chat, cursor, HUD or player names).
 - `README.md`: the shared project table names the stats-shipper and the official server configs under server-tools and this repo's asset guide; the intro says the project READMEs show images straight from here (the mod README and the org profile have a screenshot section since this sweep).
 
