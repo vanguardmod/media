@@ -13,10 +13,16 @@ to the date.
 
 ### Added
 
+- `fun-modes/fun-modes-clip-model.png`: VanguardMod's own magazine models for `/vg_drop clip` (by wahke), Axis and Allied clip lying in the world, two real in-game shots side by side (960x540).
+- `gifs/fun-modes-clip-pickup.gif` (+ still): an Axis player ([BOT]Hans, second test client) drops a clip, VGTester walks over it and picks it up ("Picked up an Ammo Pack"); no bots on the server, every frame checked (no menu, console, chat/notify, cursor or non-bot name).
 - `gifs/fun-modes-infinite-ammo.gif` (+ still) re-cut: the ammo-counter inset moved from the bottom right to the bottom left, because the features page's play/pause button sits on the bottom-right corner of every GIF card and hid the counter. Same recording, size and length.
 - `gifs/fun-modes-infinite-ammo.gif`, `fun-modes-damage-xp.gif`, `fun-modes-shootable.gif` (+ stills): the last three v0.13.0 fun cards of the features page that had no media (infinite ammo, XP for damage, shootable projectiles), recorded with the v0.13.0 release on rig F (Omni-bots, VGTester); every frame checked (no menu, console, chat, RECORD marker, cursor or non-bot name). Recipes in `gifs/INDEX.md`.
 
 ### Changed
+
+- `fun-modes/fun-modes-dog-tag-model.png`: re-shot with VanguardMod's own dog tag models (by wahke) instead of the stock mine marker: Axis and Allied tag side by side, upright, hovering (now 960x540).
+- `gifs/fun-modes-dog-tags.gif` (+ still): re-recorded with the own dog tag model (hovering, spinning, bobbing) and the collect popup; now 640x360 like the other fun GIFs. Bots kicked after the kill, so no kill feed or chat; every frame checked.
+- `gifs/fun-modes-drop-items.gif` (+ still): re-recorded; the dropped clip now shows the own Thompson-style magazine model instead of the field ops ammo pack. No bots on the server, every frame checked.
 
 - `menus/menus-esc-main{,-de}.png`, `menus/menus-admin-{en,de}.png`, `menus/menus-admin-l1-{en,de}.png`: re-shot with the mod v0.13.1 release build (same filenames and sizes). The ESC menu shows the complete logo with the full "VANGUARDMOD" ribbon, no grey line above ADMIN, and an underlined A. The admin menus' LAST RESULTS strip wraps long answers instead of cutting them off. Keyboard and relative mouse moves only, cursor parked off screen, bots and VGTester only; every shot checked.
 
