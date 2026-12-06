@@ -11,6 +11,10 @@ to the date.
 
 ## [Unreleased]
 
+### Added
+
+- `gifs/fun-modes-infinite-ammo.gif`, `fun-modes-damage-xp.gif`, `fun-modes-shootable.gif` (+ stills): the last three v0.13.0 fun cards of the features page that had no media (infinite ammo, XP for damage, shootable projectiles), recorded with the v0.13.0 release on rig F (Omni-bots, VGTester); every frame checked (no menu, console, chat, RECORD marker, cursor or non-bot name). Recipes in `gifs/INDEX.md`.
+
 ### Changed
 
 - `menus/menus-esc-main{,-de}.png`, `menus/menus-admin-{en,de}.png`, `menus/menus-admin-l1-{en,de}.png`: re-shot with the mod v0.13.1 release build (same filenames and sizes). The ESC menu shows the complete logo with the full "VANGUARDMOD" ribbon, no grey line above ADMIN, and an underlined A. The admin menus' LAST RESULTS strip wraps long answers instead of cutting them off. Keyboard and relative mouse moves only, cursor parked off screen, bots and VGTester only; every shot checked.
