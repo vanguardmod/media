@@ -19,6 +19,7 @@ to the date.
 
 ### Added
 
+- `website/`: German (`-de`) shots of the `/admin`, `/server-admin` and `/clan-admin` panels, the show-once API-key and invite-link modals, and the sign-in, registration, password-reset and 2FA pages (37 new PNGs), plus `website-admin-tracker-issues-full.png`. Since website staging 665c51b these follow the visitor's language.
 - `gifs/fun-modes-dog-tags.gif`, `-poison`, `-hurt-speed`, `-fear`, `-instant-spawn`, `-no-charge` (+ stills): the v0.13.0 fun features that had no media yet (dog tags, poison syringes, wounded players slower, fear, instant spawn, no charge cost), rig C, Omni-bots and VGTester only; every frame checked (no menu, console, debug text, cursor or real player name). Recipes in `gifs/INDEX.md`.
 - `fun-modes/fun-modes-dog-tag-model.png`: the dog tag (stock mine marker) lying in the world, the first visual check of the tag model.
 - `menus/menus-adminfun{,-l3}-{en,de}.png`: the v0.13.0 FUN panel of the admin menu (vanguard#76): all buttons live with "All players", and a level with only `pip pop` (others greyed, `all` off).
@@ -39,6 +40,7 @@ to the date.
 
 ### Changed
 
+- `website/`: every page and panel shot re-taken from website staging 665c51b (UI fix sweep: icon-only phone topbar, stacked ban/server tables on phones, sticky footer, panel dates as `Y-m-d H:i`, narrower panel tables, ban id as ban title, server-admin ban status, WolfGuard ban list page, tracker DE texts, downloads manual labels). The ban detail and appeal shots now use a ban id from the demo set (the old ban detail shot showed the 404 page). Coming-soon and error 403/419/429/500/503 shots are unchanged. `website/INDEX.md` updated.
 - `menus/menus-adminfun{,-l3}-{en,de}.png` and `menus/menus-admin-{en,de}.png` cropped to the menu window (912x673): the originals showed a faint chat line ("... hat allen Funken unter die Füße gesprüht") under the window. Window content unchanged.
 - `menus/menus-admin-{en,de}.png`: re-shot on a fun server with the v0.13.0 candidate: new FUN ... button in the player column.
 - `gifs/hitboxes-moving-compare.gif` (+ still) re-cut to 16:9 (640x360), the aspect the website and manual layouts expect.
