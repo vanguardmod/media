@@ -21,6 +21,7 @@ to the date.
 
 ### Changed
 
+- `fun-modes/fun-modes-dog-tag-model.png`: re-shot with wahke's brightened allied dog tag texture (lighter, greyer olive plates for visibility in shadow, vanguard#95). Same size (960x540), Axis left, Allies right, sunlit floor on oasis (rig T), tag frames picked from a 0.05 s burst; checked (no HUD, crosshair, menu or name).
 - `menus/menus-admin-en.png`, `menus-admin-de.png` re-shot for mod v0.14.0: the admin menu now has the BOTS ... button (MATCH column, hotkey B) and the MAP LIST moved down one row.
 - `gifs/fun-modes-poison.gif` (+ still): re-recorded for the new poison vignette (vanguard feat/poison-vignette, artwork "Poison vignette: wahke"): the victim's view with the green screen edge fading in, pulsing under the red tick flashes and fading out when the poison wears off; full frame, HUD on, bots only (rig P); every frame checked (no menu, console, cursor, RECORD marker or non-bot name). Recipe in `gifs/INDEX.md`.
 - `fun-modes/fun-modes-dog-tag-model.png`: re-shot with VanguardMod's own dog tag models (by wahke) instead of the stock mine marker: Axis and Allied tag side by side, upright, hovering (now 960x540).
