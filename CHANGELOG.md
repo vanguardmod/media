@@ -13,6 +13,7 @@ to the date.
 
 ### Added
 
+- `gifs/fun-modes-infinite-ammo.gif` (+ still) re-cut: the ammo-counter inset moved from the bottom right to the bottom left, because the features page's play/pause button sits on the bottom-right corner of every GIF card and hid the counter. Same recording, size and length.
 - `gifs/fun-modes-infinite-ammo.gif`, `fun-modes-damage-xp.gif`, `fun-modes-shootable.gif` (+ stills): the last three v0.13.0 fun cards of the features page that had no media (infinite ammo, XP for damage, shootable projectiles), recorded with the v0.13.0 release on rig F (Omni-bots, VGTester); every frame checked (no menu, console, chat, RECORD marker, cursor or non-bot name). Recipes in `gifs/INDEX.md`.
 
 ### Changed
