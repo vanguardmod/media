@@ -40,10 +40,10 @@
 | menus-changelog-newest-de.png | CHANGELOG (key E) from the main menu: newest entry v0.12.0, NEWER greyed out (German) | v0.12.0 release build | - | `cl_lang de` | 2026-12-05 |
 | menus-main-exit.png | EXIT (key X): quit confirmation | v0.12.0 release build | - | `cl_lang en` | 2026-12-05 |
 | menus-main-exit-de.png | EXIT (key X): quit confirmation (German) | v0.12.0 release build | - | `cl_lang de` | 2026-12-05 |
-| menus-esc-main.png | ESC menu in game of an admin (VGTester level 5): ADMIN row without the old grey line above it, underlined A; below it the complete 80x80 VanguardMod logo with the full ribbon and the version label (v0.14.0). HUD off (`cg_draw2D 0`), cursor parked off screen. | VanguardMod v0.14.0 (release build) | oasis | `vg_fun 1`, no bots, `cl_lang en`, spectator | 2026-12-06 |
-| menus-esc-main-de.png | The same ESC menu of an admin with `cl_lang de` (title "Menü"), version label v0.14.0. | VanguardMod v0.14.0 (release build) | oasis | `vg_fun 1`, no bots, `cl_lang de`, spectator | 2026-12-06 |
-| menus-esc-player.png | ESC menu of a player without an admin level: no ADMIN row, the complete logo and the version label right under EXIT. Same run as menus-esc-main.png. | VanguardMod v0.13.1 (release build) | oasis | `vg_fun 0`, 7 bots, `cl_lang en`, spectator | 2026-12-06 |
-| menus-esc-player-de.png | The same player ESC menu with `cl_lang de`; a bot name far away in the background. | VanguardMod v0.13.1 (release build) | oasis | `vg_fun 0`, 7 bots, `cl_lang de`, spectator | 2026-12-06 |
+| menus-esc-main.png | ESC menu in game of an admin (VGTester level 5): ADMIN row, underlined A; below it the complete 80x80 VanguardMod logo with the full ribbon and the version label (v0.15.0). HUD off (`cg_draw2D 0`), cursor parked off screen. | VanguardMod v0.15.0 (published release) | oasis | `vg_fun 1`, no bots, `cl_lang en`, spectator | 2026-12-06 |
+| menus-esc-main-de.png | The same ESC menu of an admin with `cl_lang de` (title "Menü"), version label v0.15.0. | VanguardMod v0.15.0 (published release) | oasis | `vg_fun 1`, no bots, `cl_lang de`, spectator | 2026-12-06 |
+| menus-esc-player.png | ESC menu of a player without an admin level: no ADMIN row, the complete logo and the version label (v0.15.0) right under EXIT. | VanguardMod v0.15.0 (published release) | oasis | `vg_fun 0`, 8 bots, `cl_lang en`, spectator, `cg_draw2D 0`, `cg_drawSpectatorNames 0` | 2026-12-06 |
+| menus-esc-player-de.png | The same player ESC menu with `cl_lang de`. | VanguardMod v0.15.0 (published release) | oasis | `vg_fun 0`, 8 bots, `cl_lang de`, spectator, `cg_draw2D 0`, `cg_drawSpectatorNames 0` | 2026-12-06 |
 | menus-esc-vote.png | ESC > VOTE (key V) | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang en`, spectator | 2026-12-05 |
 | menus-esc-vote-de.png | ESC > VOTE (key V) (German) | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang de`, spectator | 2026-12-05 |
 | menus-esc-vote-misc.png | VOTE > MISC | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang en`, spectator | 2026-12-05 |
@@ -60,8 +60,8 @@
 | menus-esc-options-game-de.png | OPTIONS > GAME (German) | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang de`, spectator | 2026-12-05 |
 | menus-esc-options-view.png | OPTIONS > VIEW | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang en`, spectator | 2026-12-05 |
 | menus-esc-options-view-de.png | OPTIONS > VIEW (German) | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang de`, spectator | 2026-12-05 |
-| menus-esc-options-controls.png | OPTIONS > CONTROLS | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang en`, spectator | 2026-12-05 |
-| menus-esc-options-controls-de.png | OPTIONS > CONTROLS (German) | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang de`, spectator | 2026-12-05 |
+| menus-esc-options-controls.png | OPTIONS > CONTROLS with the fourth button VANGUARDMOD (BACK / ADVANCED / VANGUARDMOD / DEFAULT); the rig's own binds are shown | VanguardMod v0.15.0 (published release) | oasis | `vg_fun 0`, 8 bots, `cl_lang en`, spectator, `cg_draw2D 0` | 2026-12-06 |
+| menus-esc-options-controls-de.png | OPTIONS > CONTROLS (German): ZURÜCK / ERWEITERT / VANGUARDMOD / STANDARD | VanguardMod v0.15.0 (published release) | oasis | `vg_fun 0`, 8 bots, `cl_lang de`, spectator, `cg_draw2D 0` | 2026-12-06 |
 | menus-esc-options-system.png | OPTIONS > SYSTEM | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang en`, spectator | 2026-12-05 |
 | menus-esc-options-system-de.png | OPTIONS > SYSTEM (German) | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang de`, spectator | 2026-12-05 |
 | menus-esc-favorite.png | ESC > FAVORITE (key F): add-favourite confirmation for the local server | v0.12.0 release build | oasis | `vg_fun 0`, 7 bots, `cl_lang en`, spectator | 2026-12-05 |
