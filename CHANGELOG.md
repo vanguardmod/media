@@ -11,6 +11,10 @@ to the date.
 
 ## [Unreleased]
 
+### Changed
+
+- `fun-modes/fun-modes-dog-tag-model.png`: re-shot with the v0.13.0 QA fix (vanguard#82); the dog tag now stands upright instead of lying flat. Same filename and size (616x346).
+
 ### Added
 
 - `gifs/fun-modes-dog-tags.gif`, `-poison`, `-hurt-speed`, `-fear`, `-instant-spawn`, `-no-charge` (+ stills): the v0.13.0 fun features that had no media yet (dog tags, poison syringes, wounded players slower, fear, instant spawn, no charge cost), rig C, Omni-bots and VGTester only; every frame checked (no menu, console, debug text, cursor or real player name). Recipes in `gifs/INDEX.md`.
